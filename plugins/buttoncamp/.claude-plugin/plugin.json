@@ -1,0 +1,26 @@
+{
+  "name": "buttoncamp",
+  "version": "0.1.0",
+  "description": "Get real people to play your web game and hear what they think. Your agent uploads the build, asks for players and reads back what they said and did.",
+  "author": {
+    "name": "Buttoncamp",
+    "url": "https://buttoncamp.com"
+  },
+  "homepage": "https://buttoncamp.com/docs",
+  "repository": "https://github.com/buttoncamp/plugin",
+  "license": "MIT",
+  "keywords": [
+    "playtesting",
+    "games",
+    "game-development",
+    "user-research",
+    "mcp"
+  ],
+  "displayName": "Buttoncamp",
+  "mcpServers": {
+    "buttoncamp": {
+      "type": "http",
+      "url": "https://app.buttoncamp.com/mcp"
+    }
+  }
+}

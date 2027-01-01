@@ -1,0 +1,20 @@
+{
+  "name": "buttoncamp",
+  "interface": {
+    "displayName": "Buttoncamp"
+  },
+  "plugins": [
+    {
+      "name": "buttoncamp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/buttoncamp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
