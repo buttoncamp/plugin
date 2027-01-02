@@ -16,7 +16,8 @@ ask them to paste a key into the chat.
 Find out what the developer wants to learn before you build anything. "Is it good?" is not a question players can answer.
 "Do new players get past the first level?" is.
 
-`list_templates` has a ready-made test for the usual questions. Recommend one and say why. To choose between titles, capsules
+`list_templates` has a ready-made test for the usual questions. Recommend one and say why, then
+read its guide (`list_templates` with its `template_id`). To choose between titles, capsules
 or art styles, use a quiz: it needs no build. Go to step 4.
 
 ## 2. Export the build
