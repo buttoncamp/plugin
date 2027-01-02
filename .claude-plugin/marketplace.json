@@ -1,0 +1,15 @@
+{
+  "name": "buttoncamp",
+  "description": "Buttoncamp for coding agents",
+  "owner": {
+    "name": "Buttoncamp",
+    "url": "https://buttoncamp.com"
+  },
+  "plugins": [
+    {
+      "name": "buttoncamp",
+      "source": "./plugins/buttoncamp",
+      "description": "Get real people to play your web game and hear what they think. Your agent uploads the build, asks for players and reads back what they said and did."
+    }
+  ]
+}

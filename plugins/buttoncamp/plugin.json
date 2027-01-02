@@ -1,0 +1,44 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "buttoncamp",
+  "version": "0.1.0",
+  "description": "Get real people to play your web game and hear what they think. Your agent uploads the build, asks for players and reads back what they said and did.",
+  "author": {
+    "name": "Buttoncamp",
+    "url": "https://buttoncamp.com"
+  },
+  "homepage": "https://buttoncamp.com/docs",
+  "repository": "https://github.com/buttoncamp/plugin",
+  "license": "MIT",
+  "keywords": [
+    "playtesting",
+    "games",
+    "game-development",
+    "user-research",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Buttoncamp",
+        "shortDescription": "Real people play your game",
+        "longDescription": "Get real people to play your web game and hear what they think. Your agent uploads the build, asks for players and reads back what they said and did.",
+        "developerName": "Hypervisor Studio, LLC",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://buttoncamp.com",
+        "privacyPolicyURL": "https://buttoncamp.com/privacy",
+        "termsOfServiceURL": "https://buttoncamp.com/terms",
+        "defaultPrompt": [
+          "Get five people to play this game and tell me where they get stuck.",
+          "What did players say in my last playtest?"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
